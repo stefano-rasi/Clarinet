@@ -12,9 +12,10 @@ class BaroqueClarinet:
     JOINT_LENGTH = 16
     JOINT_THICKNESS = 1.5
 
+    THUMB_HOLE_POSITION = 121
+
     TONE_HOLE_DIAMETER = 6
     TONE_HOLE_POSITIONS = (140, 163, 192, 227, 270, 289, 335)
-    THUMB_HOLE_POSITION = 121
 
     JOINT_CLEARANCE = 0.05
     MOUTHPIECE_CLEARANCE = 0.1
@@ -96,9 +97,9 @@ class BaroqueClarinet:
     def lower_body(self):
         return self.segment(0, self.body_joint_z)
 
-RED = 'hsl(0, 100%, 50%)'
+RED = 'hsl(10, 75%, 50%)'
 
-OPACITY = 0.5
+OPACITY = 0.9
 
 clarinet = BaroqueClarinet()
 
